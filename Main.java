@@ -32,7 +32,7 @@ public class Main {
 
         System.out.println("\nFIN DE LA BATALLA \n");
 
-        System.out.println("🏅 RESULTADOS FINALES 🏅");
+        System.out.println("RESULTADOS FINALES");
         guerrero.mostrarInformacion();
         mago.mostrarInformacion();
         dragon.mostrarInformacion();
